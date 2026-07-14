@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: com.fernandopaniagua.IFCD0014_2026_06_calculadora_ws.Ifcd0014202606CalculadoraWsApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 3.300 s <<< FAILURE! -- in com.fernandopaniagua.IFCD0014_2026_06_calculadora_ws.Ifcd0014202606CalculadoraWsApplicationTests
+com.fernandopaniagua.IFCD0014_2026_06_calculadora_ws.Ifcd0014202606CalculadoraWsApplicationTests.testSuma_Exitoso -- Time elapsed: 0.905 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "com.fernandopaniagua.IFCD0014_2026_06_calculadora_ws.service.CalculadoraServiceImpl.suma(int, int)" because "calculadoraService" is null
+	at com.fernandopaniagua.IFCD0014_2026_06_calculadora_ws.Ifcd0014202606CalculadoraWsApplicationTests.testSuma_Exitoso(Ifcd0014202606CalculadoraWsApplicationTests.java:32)
+
+com.fernandopaniagua.IFCD0014_2026_06_calculadora_ws.Ifcd0014202606CalculadoraWsApplicationTests.testResta_Exitoso -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "com.fernandopaniagua.IFCD0014_2026_06_calculadora_ws.service.CalculadoraServiceImpl.resta(int, int)" because "calculadoraService" is null
+	at com.fernandopaniagua.IFCD0014_2026_06_calculadora_ws.Ifcd0014202606CalculadoraWsApplicationTests.testResta_Exitoso(Ifcd0014202606CalculadoraWsApplicationTests.java:46)
+
